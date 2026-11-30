@@ -5,7 +5,7 @@ window.HODHOD_BOT_CONFIG = {
   subtitle: 'أكاديمية هدهد',
   welcome: 'مرحباً بك في أكاديمية هدهد 👋 كيف أقدر أساعدك؟',
   teaser: 'كيف أقدر أساعدك؟',
-  phone: '97474400888',
+  phone: '0022226707025',
   right: 16,
   bottom: 24,
   avatarWidth: 120,
